@@ -1,4 +1,4 @@
-# Welcome to the c256-tracker wiki!
+# Welcome to the C256 Tracker wiki!
 
 This is a music program that allows you to play RAD Tracker files.
 
